@@ -4,7 +4,7 @@ _Fecha original: 28 de diciembre de 2026._
 
 Admapu parte 2027 con una restricción bien concreta: soy una sola persona y puedo dedicarle unas cuatro horas a la semana. Son cerca de 208 horas en todo el año, y eso suponiendo que no me enfermo, no salgo de vacaciones y nada se rompe.
 
-Con ese presupuesto no alcanza para hacer de todo. Así que, antes de abrir el editor, me senté a ordenar qué vale la pena terminar, qué puede esperar y qué simplemente no va a pasar. El resultado es el [roadmap 2027](https://github.com/Admapu/admapu/blob/main/docs/2027_roadmap/README.md), que ya está publicado como borrador en el repositorio.
+Con ese presupuesto no alcanza para hacer de todo. Así que, antes de abrir el editor, me senté a ordenar qué vale la pena terminar primero y qué puede esperar. El resultado es el [roadmap 2027](https://github.com/Admapu/admapu/blob/main/docs/2027_roadmap/README.md), que ya está publicado como borrador en el repositorio.
 
 En este post cuento la parte que no cabe en una tabla: por qué elegí esas prioridades y dónde creo que se puede caer el plan.
 
@@ -64,15 +64,18 @@ No hay fondos reales involucrados, pero es justo el tipo de error que los timelo
 
 ---
 
-## Lo que no va a pasar en 2027
+## No es prioridad para 2027
 
-Decir que no también es parte del plan:
+Hay varias cosas que me gustaría ver en Admapu y que no están entre las tres prioridades:
 
-- no habrá lanzamiento en mainnet ni fondos reales,
-- no habrá DAO, ni account abstraction, ni programas sociales nuevos,
-- no habrá una app de admisión escolar para familias.
+- llegar a mainnet,
+- avanzar en gobernanza (DAO) y account abstraction,
+- sumar nuevos programas sociales,
+- construir una app de admisión escolar pensada para las familias.
 
-Tampoco hay una institución pública detrás. No he contactado a ninguna, y el plan no depende de que eso ocurra. Admapu sigue siendo un proyecto personal, experimental y sin fines de lucro.
+No están descartadas. La intención es trabajar para llegar a ellas, y si aparece tiempo o ayuda, alguna podría adelantarse. Pero con cuatro horas a la semana, primero va lo que hace posible todo lo demás.
+
+Por ahora tampoco hay una institución pública detrás. No he contactado a ninguna, y el plan no depende de que eso ocurra. Admapu sigue siendo un proyecto personal, experimental y sin fines de lucro.
 
 ---
 
