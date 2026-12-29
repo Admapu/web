@@ -1,5 +1,11 @@
 [
   {
+    "slug": "roadmap-2027-admapu",
+    "title": "Admapu en 2027: tres prioridades",
+    "date": "2026-12-28",
+    "summary": "Qué viene para Admapu en 2027: elegir la red, reemplazar el mock por una prueba ZK real y construir una versión mínima de admisión escolar verificable."
+  },
+  {
     "slug": "sae-onchain-admision-escolar-verificable",
     "title": "Admisión escolar verificable: cómo llevar las reglas del SAE a infraestructura pública",
     "date": "2026-06-19",
